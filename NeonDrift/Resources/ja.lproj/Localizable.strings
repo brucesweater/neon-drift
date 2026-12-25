@@ -1,0 +1,64 @@
+/* Neon Drift: Kiyomachi — 日本語 */
+"app.title" = "NEON DRIFT";
+"app.subtitle" = "KIYOMACHI";
+"app.tagline" = "雨に濡れたネオンの街へ";
+"title.tapToStart" = "タップしてスタート";
+
+"menu.newGame" = "はじめから";
+"menu.continue" = "つづきから";
+"menu.settings" = "設定";
+"menu.back" = "戻る";
+
+"settings.title" = "設定";
+"settings.section.language" = "言語";
+"settings.section.graphics" = "グラフィック";
+"settings.section.accessibility" = "アクセシビリティ";
+"settings.section.audio" = "サウンド";
+
+"settings.graphics.preset" = "画質";
+"settings.graphics.batterySaver" = "バッテリー優先";
+"settings.graphics.balanced" = "バランス";
+"settings.graphics.cinematic" = "シネマティック";
+"settings.graphics.batterySaver.detail" = "雨と人通りを控えめに。バッテリーが最も長持ちします。";
+"settings.graphics.balanced.detail" = "推奨。ネオンの雰囲気と安定した動作を両立します。";
+"settings.graphics.cinematic.detail" = "雨と反射をより濃密に。新しい iPhone 向けです。";
+
+"settings.haptics" = "触覚フィードバック";
+"settings.reducedMotion" = "視差効果を減らす";
+"settings.screenShake" = "画面の揺れ";
+"settings.autoSprint" = "オートダッシュ";
+"settings.subtitles" = "字幕";
+"settings.textScale" = "文字サイズ";
+"settings.cameraSensitivity" = "カメラ感度";
+"settings.invertCameraY" = "カメラ上下反転";
+"settings.touchOpacity" = "操作パネルの不透明度";
+
+"settings.audio.master" = "全体音量";
+"settings.audio.music" = "音楽";
+"settings.audio.effects" = "効果音";
+"settings.audio.ambience" = "環境音";
+
+"settings.language.english" = "English";
+"settings.language.simplifiedChinese" = "简体中文";
+"settings.language.japanese" = "日本語";
+"settings.language.spanish" = "Español";
+"settings.resetDefaults" = "初期設定に戻す";
+
+"phase.banner" = "フェーズ 1 — メニュー";
+"phase.detail" = "タイトル、メニュー、設定が揃いました。街を歩くのはフェーズ 2 から。";
+"phase.renderer" = "レンダラー：RealityKit ARView（非AR）";
+
+/* Phase 1 — menu flow */
+"menu.characterSelect" = "キャラクター選択";
+"menu.credits" = "クレジット";
+"menu.help" = "操作方法";
+"menu.newGame.confirmTitle" = "新しく始めますか？";
+"menu.newGame.confirmBody" = "キヨマチでの現在の進行状況が上書きされます。元に戻すことはできません。";
+"common.cancel" = "キャンセル";
+"common.start" = "はじめる";
+"characterSelect.title" = "キャラクター選択";
+"characterSelect.placeholder" = "レン、ミカ、ソラ、アヤはフェーズ 3 で登場します。外見のカスタマイズも同時に開放されます。";
+"credits.title" = "クレジット";
+"credits.body" = "『NEON DRIFT: KIYOMACHI』はオリジナル作品です。街、登場人物、看板、音楽、物語はすべて架空のものであり、実在の場所・企業・ブランドとは関係ありません。";
+"help.title" = "操作方法";
+"help.body" = "左のスティックで移動し、画面の右側をドラッグして視点を動かします。プロンプトが表示されたら、右手側のボタンで操作します。詳しい操作は街とともにフェーズ 2 から。";

@@ -1,0 +1,64 @@
+/* Neon Drift: Kiyomachi — 简体中文 */
+"app.title" = "NEON DRIFT";
+"app.subtitle" = "KIYOMACHI";
+"app.tagline" = "雨夜霓虹下的城市";
+"title.tapToStart" = "轻触开始";
+
+"menu.newGame" = "新游戏";
+"menu.continue" = "继续游戏";
+"menu.settings" = "设置";
+"menu.back" = "返回";
+
+"settings.title" = "设置";
+"settings.section.language" = "语言";
+"settings.section.graphics" = "画面";
+"settings.section.accessibility" = "辅助功能";
+"settings.section.audio" = "音频";
+
+"settings.graphics.preset" = "画质";
+"settings.graphics.batterySaver" = "省电模式";
+"settings.graphics.balanced" = "均衡";
+"settings.graphics.cinematic" = "电影级";
+"settings.graphics.batterySaver.detail" = "减弱雨势与人流，续航最长。";
+"settings.graphics.balanced.detail" = "推荐。兼顾霓虹氛围与流畅表现。";
+"settings.graphics.cinematic.detail" = "更密的雨与更强的反射，适合较新的 iPhone。";
+
+"settings.haptics" = "触感反馈";
+"settings.reducedMotion" = "减弱动态效果";
+"settings.screenShake" = "画面震动";
+"settings.autoSprint" = "自动冲刺";
+"settings.subtitles" = "字幕";
+"settings.textScale" = "文字大小";
+"settings.cameraSensitivity" = "镜头灵敏度";
+"settings.invertCameraY" = "反转镜头纵向";
+"settings.touchOpacity" = "控件透明度";
+
+"settings.audio.master" = "总音量";
+"settings.audio.music" = "音乐";
+"settings.audio.effects" = "音效";
+"settings.audio.ambience" = "环境音";
+
+"settings.language.english" = "English";
+"settings.language.simplifiedChinese" = "简体中文";
+"settings.language.japanese" = "日本語";
+"settings.language.spanish" = "Español";
+"settings.resetDefaults" = "恢复默认设置";
+
+"phase.banner" = "阶段 1 — 菜单流程";
+"phase.detail" = "标题、菜单与设置已完成。城市漫步将于阶段 2 开始。";
+"phase.renderer" = "渲染器：RealityKit ARView（非 AR）";
+
+/* Phase 1 — menu flow */
+"menu.characterSelect" = "选择角色";
+"menu.credits" = "制作名单";
+"menu.help" = "操作说明";
+"menu.newGame.confirmTitle" = "开始新游戏？";
+"menu.newGame.confirmBody" = "这将覆盖你在清町的当前进度，且无法撤销。";
+"common.cancel" = "取消";
+"common.start" = "开始";
+"characterSelect.title" = "选择角色";
+"characterSelect.placeholder" = "怜、美香、空与彩将于阶段 3 登场，届时也会开放外观自定义。";
+"credits.title" = "制作名单";
+"credits.body" = "《NEON DRIFT: KIYOMACHI》为原创作品。城市、角色、招牌、音乐与故事均为虚构，如与现实中的地点、商家或品牌雷同，纯属巧合。";
+"help.title" = "操作说明";
+"help.body" = "用左侧摇杆移动，在屏幕右半边拖动可转动视角。出现提示时，点按右手拇指旁的按钮进行互动。完整操作将随城市于阶段 2 开放。";

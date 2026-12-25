@@ -1,0 +1,64 @@
+/* Neon Drift: Kiyomachi — Español */
+"app.title" = "NEON DRIFT";
+"app.subtitle" = "KIYOMACHI";
+"app.tagline" = "Una noche en la ciudad de neón y lluvia";
+"title.tapToStart" = "Toca para empezar";
+
+"menu.newGame" = "Partida nueva";
+"menu.continue" = "Continuar";
+"menu.settings" = "Ajustes";
+"menu.back" = "Atrás";
+
+"settings.title" = "Ajustes";
+"settings.section.language" = "Idioma";
+"settings.section.graphics" = "Gráficos";
+"settings.section.accessibility" = "Accesibilidad";
+"settings.section.audio" = "Audio";
+
+"settings.graphics.preset" = "Calidad";
+"settings.graphics.batterySaver" = "Ahorro de batería";
+"settings.graphics.balanced" = "Equilibrada";
+"settings.graphics.cinematic" = "Cinematográfica";
+"settings.graphics.batterySaver.detail" = "Menos lluvia y menos gente. La mayor duración de batería.";
+"settings.graphics.balanced.detail" = "Recomendada. Ambiente de neón completo con rendimiento estable.";
+"settings.graphics.cinematic.detail" = "Lluvia más densa y mejores reflejos. Para iPhone recientes.";
+
+"settings.haptics" = "Vibración";
+"settings.reducedMotion" = "Reducir movimiento";
+"settings.screenShake" = "Sacudida de pantalla";
+"settings.autoSprint" = "Carrera automática";
+"settings.subtitles" = "Subtítulos";
+"settings.textScale" = "Tamaño del texto";
+"settings.cameraSensitivity" = "Sensibilidad de la cámara";
+"settings.invertCameraY" = "Invertir eje Y de la cámara";
+"settings.touchOpacity" = "Opacidad de los controles";
+
+"settings.audio.master" = "General";
+"settings.audio.music" = "Música";
+"settings.audio.effects" = "Efectos";
+"settings.audio.ambience" = "Ambiente";
+
+"settings.language.english" = "English";
+"settings.language.simplifiedChinese" = "简体中文";
+"settings.language.japanese" = "日本語";
+"settings.language.spanish" = "Español";
+"settings.resetDefaults" = "Restablecer valores";
+
+"phase.banner" = "Fase 1 — Menús";
+"phase.detail" = "Título, menú y ajustes listos. Caminar por la ciudad empieza en la Fase 2.";
+"phase.renderer" = "Motor: RealityKit ARView (sin AR)";
+
+/* Phase 1 — menu flow */
+"menu.characterSelect" = "Elegir personaje";
+"menu.credits" = "Créditos";
+"menu.help" = "Cómo jugar";
+"menu.newGame.confirmTitle" = "¿Empezar una partida nueva?";
+"menu.newGame.confirmBody" = "Esto reemplazará tu progreso actual en Kiyomachi y no se puede deshacer.";
+"common.cancel" = "Cancelar";
+"common.start" = "Empezar";
+"characterSelect.title" = "Elegir personaje";
+"characterSelect.placeholder" = "Ren, Mika, Sora y Aya llegan en la Fase 3, junto con el estudio de personalización.";
+"credits.title" = "Créditos";
+"credits.body" = "Neon Drift: Kiyomachi es una obra original. La ciudad, sus personajes, letreros, música e historias son inventados. Cualquier parecido con un lugar, negocio o marca real no es intencionado.";
+"help.title" = "Cómo jugar";
+"help.body" = "Muévete con el stick de la izquierda. Arrastra en la parte derecha para mirar alrededor. Cuando aparezca un aviso, toca el botón junto a tu pulgar derecho para interactuar. Los controles completos llegan con la ciudad en la Fase 2.";
